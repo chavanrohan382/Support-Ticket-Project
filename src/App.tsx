@@ -43,7 +43,7 @@ useEffect(() => {
     .then((data: ApiTodo[]) => {
   const formattedTickets: Ticket[] = data.map((item) => ({
     id: item.id,
-    customer:'Customer ${item.id}',
+   customer: `Customer ${item.id}`,
     category: "General",
    urgency: item.id <= 4 ? "High" : item.completed ? "Low" : "Medium",
     status: item.completed ? "Closed" : "Open",
